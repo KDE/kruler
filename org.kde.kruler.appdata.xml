@@ -50,6 +50,7 @@
   <name xml:lang="tr">KRuler</name>
   <name xml:lang="ug">K سىزغۇچ</name>
   <name xml:lang="uk">KRuler</name>
+  <name xml:lang="uz">KRuler</name>
   <name xml:lang="zh-CN">KRuler 屏幕标尺</name>
   <name xml:lang="zh-TW">KRuler</name>
   <launchable type="desktop-id">org.kde.kruler.desktop</launchable>
@@ -98,6 +99,7 @@
   <summary xml:lang="tr">Ekran Cetveli</summary>
   <summary xml:lang="ug">ئېكران سىزغۇچ</summary>
   <summary xml:lang="uk">Екранна лінійка</summary>
+  <summary xml:lang="uz">Ekran çizğiçi</summary>
   <summary xml:lang="zh-CN">屏幕标尺工具</summary>
   <summary xml:lang="zh-TW">螢幕尺規</summary>
   <description>
@@ -145,6 +147,7 @@
     <p xml:lang="sv">Kruler är en skärmlinjal för att mäta bildpunkter. Placera nollan på startpunkten och mät det exakta avståndet i bildpunkter mellan startpunkten och pekaren.</p>
     <p xml:lang="tr">KRuler, pikselleri ölçmek için ekran üstü bir cetveldir. 0’ı başlangıç noktanızda konumlandırın ve başlangıç noktası ile imleciniz arasındaki kesin piksel uzaklığını ölçün.</p>
     <p xml:lang="uk">KRuler — екранна лінійка для вимірювання відстаней у пікселях. Розташуйте нульову позначку у початковій точці вимірювання і виміряйте відстань між початковою точкою та вказівником миші.</p>
+    <p xml:lang="uz">KRuler — piksellarni ölçaş uçun ekran çizğiçi. 0 ni boşlanğiç nuqtaga qöying va boşlanğiç nuqta bilan kursor orasidagi aniq piksel masofasini ölçang.</p>
     <p xml:lang="zh-CN">KRuler 是一款用于测量屏幕像素距离的虚拟标尺工具。先将标尺的 0 位放置在测量起点，然后移动鼠标光标，即可测量起点和光标之间的精确像素距离。</p>
     <p xml:lang="zh-TW">KRuler 是一個用以測量像素的，在螢幕上顯示的直尺。在您的起始點標記為 0 並測量出您的起始點到游標的精確像素距離。</p>
   </description>
@@ -204,6 +207,7 @@
       <caption xml:lang="tr">Ana uygulama penceresi</caption>
       <caption xml:lang="ug">ئاساسىي پىروگرامما كۆزنىكى</caption>
       <caption xml:lang="uk">Основне вікно програми</caption>
+      <caption xml:lang="uz">Ilovaning asosiy oynasi</caption>
       <caption xml:lang="zh-CN">主应用程序窗口</caption>
       <caption xml:lang="zh-TW">應用程式主視窗</caption>
       <image>https://cdn.kde.org/screenshots/kruler/kruler.png</image>
