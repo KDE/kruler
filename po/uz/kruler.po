@@ -1,54 +1,54 @@
 # translation of kruler.po to Uzbek
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kruler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2004-06-27 11:00+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AlwaysOnTop)
 #: cfg_advanced.ui:20
 #, kde-format
 msgid ""
 "If this option is enabled, the window is being kept above other windows."
-msgstr ""
+msgstr "Agar bu parametr yoqilsa, oyna boşqa oynalar ustida saqlanadi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AlwaysOnTop)
 #: cfg_advanced.ui:23
 #, kde-format
 msgid "Always on top"
-msgstr ""
+msgstr "Doimo yuqorida"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: cfg_appearance.ui:17
 #, kde-format
 msgid "Background color:"
-msgstr ""
+msgstr "Orqa fon rangi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: cfg_appearance.ui:27
 #, kde-format
 msgid "Font:"
-msgstr ""
+msgstr "Şrift:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TrayIcon)
 #: cfg_appearance.ui:37
 #, kde-format
 msgid "Show tray icon"
-msgstr ""
+msgstr "Trey nişonçasini körsatiş"
 
 #: klineal.cpp:85
-#, fuzzy, kde-format
-#| msgid "KRuler"
+#, kde-format
 msgctxt "@title:window"
 msgid "KRuler"
 msgstr "KRuler"
@@ -59,159 +59,159 @@ msgid ""
 "This is a tool to measure pixel distances on the screen. It is useful for "
 "working on layouts of dialogs, web pages etc."
 msgstr ""
+"Bu ekrandagi piksellar masofasini ölçaş vositasi. U muloqot oynalari, veb-"
+"sahifalar va şunga öxşaş maketlar ustida işlaşda foydali."
 
 #: klineal.cpp:108
 #, kde-format
 msgid "Rotate"
-msgstr ""
+msgstr "Aylantiriş"
 
 #: klineal.cpp:110
 #, kde-format
 msgid "&Scale"
-msgstr ""
+msgstr "&Şkala"
 
 #: klineal.cpp:111 klineal.cpp:331
 #, kde-format
 msgid "Right to Left"
-msgstr ""
+msgstr "Öngdan çapga"
 
 #: klineal.cpp:112
 #, kde-format
 msgid "Center Origin"
-msgstr ""
+msgstr "Markaziy sanoq boşlanğiçi"
 
 #: klineal.cpp:114
 #, kde-format
 msgid "Offset..."
-msgstr ""
+msgstr "Siljiş..."
 
 #: klineal.cpp:117
 #, kde-format
 msgid "Percentage"
-msgstr ""
+msgstr "Foiz"
 
 #: klineal.cpp:124
 #, kde-format
 msgid "O&pacity"
-msgstr ""
+msgstr "Şaf&foflik"
 
 #: klineal.cpp:331
 #, kde-format
 msgid "Left to Right"
-msgstr ""
+msgstr "Çapdan öngga"
 
 #: klineal.cpp:333
 #, kde-format
 msgid "Bottom to Top"
-msgstr ""
+msgstr "Pastdan yuqoriga"
 
 #: klineal.cpp:333
 #, kde-format
 msgid "Top to Bottom"
-msgstr ""
+msgstr "Yuqoridan pastga"
 
 #: klineal.cpp:376
 #, kde-format
 msgctxt "@title:window"
 msgid "Scale Offset"
-msgstr ""
+msgstr "Şkala siljişi"
 
 #: klineal.cpp:376
 #, kde-format
 msgid "Offset:"
-msgstr ""
+msgstr "Siljiş:"
 
 #: klineal.cpp:405
 #, kde-format
 msgid "Appearance"
-msgstr ""
+msgstr "Taşqi köriniş"
 
 #: klineal.cpp:413
 #, kde-format
 msgid "Advanced"
-msgstr ""
+msgstr "Qöşimça"
 
 #: klineal.cpp:504
 #, kde-format
 msgid "%1 px"
-msgstr ""
+msgstr "%1 px"
 
 #: klineal.cpp:511
 #, kde-format
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #. i18n: ectx: label, entry (BgColor), group (StoredSettings)
 #: kruler.kcfg:11
 #, kde-format
 msgid "Background color of the ruler."
-msgstr ""
+msgstr "Çizğiçning fon rangi."
 
 #. i18n: ectx: label, entry (Length), group (StoredSettings)
 #: kruler.kcfg:15
-#, fuzzy, kde-format
-#| msgid "&Orientation"
+#, kde-format
 msgid "Length of the ruler."
-msgstr "&Yoʻnalishi"
+msgstr "Çizğiç uzunligi."
 
 #. i18n: ectx: label, entry (ScaleFont), group (StoredSettings)
 #: kruler.kcfg:19
 #, kde-format
 msgid "Font of the text on the ruler scale."
-msgstr ""
+msgstr "Çizğiç şkalasidagi matn şrifti."
 
 #. i18n: ectx: label, entry (Horizontal), group (StoredSettings)
 #: kruler.kcfg:23
 #, kde-format
 msgid "Horizontal ruler"
-msgstr ""
+msgstr "Gorizontal çizğiç"
 
 #. i18n: ectx: label, entry (LeftToRight), group (StoredSettings)
 #: kruler.kcfg:27
-#, fuzzy, kde-format
-#| msgid "&Orientation"
+#, kde-format
 msgid "Direction of the ruler"
-msgstr "&Yoʻnalishi"
+msgstr "Çizğiç yönalişi"
 
 #. i18n: ectx: label, entry (Offset), group (StoredSettings)
 #: kruler.kcfg:31
 #, kde-format
 msgid "Offset of the origin"
-msgstr ""
+msgstr "Sanoq boşlanğiçi siljişi"
 
 #. i18n: ectx: label, entry (RelativeScale), group (StoredSettings)
 #: kruler.kcfg:35
 #, kde-format
 msgid "Is the scale of the ruler relative (percentage)"
-msgstr ""
+msgstr "Çizğiç şkalasi nisbiymi (foizda)"
 
 #. i18n: ectx: label, entry (TrayIcon), group (StoredSettings)
 #: kruler.kcfg:39
 #, kde-format
 msgid "Is a tray icon used"
-msgstr ""
+msgstr "Trey nişonçasi işlatiladimi"
 
 #. i18n: ectx: label, entry (Opacity), group (StoredSettings)
 #: kruler.kcfg:43
 #, kde-format
 msgid "Opacity of the window"
-msgstr ""
+msgstr "Oyna şaffofligi"
 
 #. i18n: ectx: label, entry (AlwaysOnTop), group (StoredSettings)
 #: kruler.kcfg:47
 #, kde-format
 msgid "Is always on top"
-msgstr ""
+msgstr "Doimo yuqoridami"
 
 #: krulersystemtray.cpp:19 main.cpp:24
 #, kde-format
 msgid "KDE Screen Ruler"
-msgstr "KDE ekran lineykasi"
+msgstr "KDE ekran çizğiçi"
 
 #: main.cpp:26
 #, kde-format
 msgid "A screen ruler by KDE"
-msgstr ""
+msgstr "KDE tomonidan yaratilgan ekran çizğiçi"
 
 #: main.cpp:28
 #, kde-format
@@ -219,155 +219,47 @@ msgid ""
 "(c) 2000 - 2008, Till Krech\n"
 "(c) 2009, Mathias Soeken"
 msgstr ""
+"(c) 2000 - 2008, Till Krech\n"
+"(c) 2009, Mathias Soeken"
 
 #: main.cpp:29
 #, kde-format
 msgid "Mathias Soeken"
-msgstr ""
+msgstr "Mathias Soeken"
 
 #: main.cpp:29
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "Taʼminotçi"
 
 #: main.cpp:30
 #, kde-format
 msgid "Till Krech"
-msgstr ""
+msgstr "Till Krech"
 
 #: main.cpp:30
 #, kde-format
 msgid "Former Maintainer and Developer"
-msgstr ""
+msgstr "Avvalgi taʼminotçi va dasturçi"
 
 #: main.cpp:31
 #, kde-format
 msgid "Gunnstein Lye"
-msgstr ""
+msgstr "Gunnstein Lye"
 
 #: main.cpp:31
 #, kde-format
 msgid "Initial port to KDE 2"
-msgstr ""
+msgstr "KDE 2 ga dastlabki ötkaziş"
 
 #: main.cpp:32
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #: main.cpp:32
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
-
-#~ msgid "KRuler"
-#~ msgstr "KRuler"
-
-#, fuzzy
-#~| msgid "Turn &Left"
-#~ msgid "Turn Left"
-#~ msgstr "&Chapga burish"
-
-#, fuzzy
-#~| msgid "&Turn Right"
-#~ msgid "Turn Right"
-#~ msgstr "&Oʻngga burish"
-
-#~ msgid "&Orientation"
-#~ msgstr "&Yoʻnalishi"
-
-#, fuzzy
-#~| msgid "&North"
-#~ msgctxt "Turn Kruler North"
-#~ msgid "&North"
-#~ msgstr "&Shimol"
-
-#, fuzzy
-#~| msgid "&East"
-#~ msgctxt "Turn Kruler East"
-#~ msgid "&East"
-#~ msgstr "Sh&arq"
-
-#, fuzzy
-#~| msgid "&South"
-#~ msgctxt "Turn Kruler South"
-#~ msgid "&South"
-#~ msgstr "&Janub"
-
-#, fuzzy
-#~| msgid "&West"
-#~ msgctxt "Turn Kruler West"
-#~ msgid "&West"
-#~ msgstr "&Gʻarb"
-
-#~ msgid "&Turn Right"
-#~ msgstr "&Oʻngga burish"
-
-#~ msgid "Turn &Left"
-#~ msgstr "&Chapga burish"
-
-#~ msgid "&Length"
-#~ msgstr "&Uzunligi"
-
-#, fuzzy
-#~| msgid "&Short"
-#~ msgctxt "Make Kruler Height Short"
-#~ msgid "&Short"
-#~ msgstr "Q&isqa"
-
-#, fuzzy
-#~| msgid "&Medium"
-#~ msgctxt "Make Kruler Height Medium"
-#~ msgid "&Medium"
-#~ msgstr "Oʻr&tacha"
-
-#, fuzzy
-#~| msgid "&Tall"
-#~ msgctxt "Make Kruler Height Tall"
-#~ msgid "&Tall"
-#~ msgstr "&Uzun"
-
-#~ msgid "&Full Screen Width"
-#~ msgstr "&Butun ekran eni"
-
-#, fuzzy
-#~| msgid "&Length"
-#~ msgid "Length..."
-#~ msgstr "&Uzunligi"
-
-#, fuzzy
-#~| msgid "&Choose Color..."
-#~ msgid "Copy Color"
-#~ msgstr "&Rangni tanlash"
-
-#~ msgid "&Full Screen Height"
-#~ msgstr "Butun ekran &uzunligi"
-
-#, fuzzy
-#~| msgid "&Length"
-#~ msgctxt "@title:window"
-#~ msgid "Ruler Length"
-#~ msgstr "&Uzunligi"
-
-#, fuzzy
-#~| msgid "&Length"
-#~ msgid "Length:"
-#~ msgstr "&Uzunligi"
-
-#, fuzzy
-#~| msgid "&Length"
-#~ msgid "Length: %1 px"
-#~ msgstr "&Uzunligi"
-
-#, fuzzy
-#~| msgid "&Orientation"
-#~ msgid "Orientation of the ruler"
-#~ msgstr "&Yoʻnalishi"
-
-#~ msgid "Choose &Font..."
-#~ msgstr "&Shriftni tanlash"
-
-#~ msgid "Programming"
-#~ msgstr "Dasturlashtirish"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
